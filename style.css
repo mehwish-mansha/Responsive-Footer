@@ -91,10 +91,10 @@ ul {
 }
 
 .top button {
-  border: 1px solid #f9f9f9;
+  border: 1px solid var(--color-muted);
   font-family: inherit;
   background: transparent;
-  color: #f9f9f9;
+  color: #821313;
   border-radius: 40px;
   overflow: hidden;
   padding: 16px 28px;
